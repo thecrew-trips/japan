@@ -1,863 +1,602 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Япония · Ноябрь 2026 — Авторский тур</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Lato:wght@300;400&family=DM+Mono:wght@300&family=Noto+Serif+JP:wght@300&display=swap" rel="stylesheet">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Япония, 3–12 апреля 2027 | The Crew</title>
+<meta name="description" content="Япония, 3–12 апреля 2027. Старый Киото, горная Такаяма, Фудзи над озером Кавагутико и ночной Токио.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thecrew-trips.github.io/japan/">
+<meta property="og:title" content="Япония, 3–12 апреля 2027">
+<meta property="og:description" content="Старый Киото, горная Такаяма, Фудзи над озером Кавагутико и ночной Токио.">
+<meta property="og:image" content="https://thecrew-trips.github.io/japan/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F4EEF0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232A2433'/%3E%3Cpath d='M4 23l7-9 4 5 3-4 10 8z' fill='%23A9BCD9'/%3E%3Ccircle cx='22' cy='10' r='3' fill='%23E7A9B4'/%3E%3C/svg%3E">
 <style>
-:root {
-  --black: #0a0908;
-  --white: #faf7f2;
-  --cream: #f0ebe2;
-  --red: #b5291c;
-  --red2: #d93f2e;
-  --gold: #c4933f;
-  --muted: #7a7060;
-  --serif: 'Playfair Display', Georgia, serif;
-  --sans: 'Lato', sans-serif;
-  --mono: 'DM Mono', monospace;
-}
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body { background: var(--black); color: var(--white); font-family: var(--sans); font-weight: 300; overflow-x: hidden; }
 
-/* ── HERO ── */
-.hero {
-  position: relative;
-  min-height: 100vh;
-  background: var(--black);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  padding: 60px 24px;
+@font-face{font-family:'Grotesk Fallback';font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/inter-cyrillic-700-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Grotesk Fallback';font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/inter-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Golos Text';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/golos-text-cyrillic-400-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Golos Text';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/golos-text-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Golos Text';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/golos-text-cyrillic-500-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Golos Text';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/golos-text-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Golos Text';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/golos-text-cyrillic-600-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Golos Text';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/golos-text-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{
+  --mist:#F4EEF0; --shell:#FCF8F5; --ink:#2A2433; --ink-2:#5F5668;
+  --protea:#E7A9B4; --protea-lt:#F7DDE2; --apricot:#F0C48E; --apricot-lt:#FBE9D2;
+  --fynbos:#A9B98F; --fynbos-lt:#E5EBDB; --lagoon:#A9BCD9; --lagoon-lt:#DDE5F1;
+  --line:rgba(42,36,51,.12);
+  --display:'Helvetica Neue', Helvetica, Arial, 'Grotesk Fallback', sans-serif;
+  --body:'Golos Text', system-ui, sans-serif;
+  --wrap:1160px;
+  --band:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='22' viewBox='0 0 48 22'%3E%3Crect width='48' height='22' fill='#FBE9D2'/%3E%3Cpath d='M0 .75h48M0 21.25h48' stroke='#2A2433' stroke-width='1.5'/%3E%3Cpath d='M-11 20 a11 11 0 0 1 22 0' fill='#E7A9B4' stroke='#2A2433' stroke-width='1.1'/%3E%3Cpath d='M-7 20 a7 7 0 0 1 14 0' fill='none' stroke='#2A2433' stroke-width='1.1'/%3E%3Cpath d='M-3 20 a3 3 0 0 1 6 0' fill='none' stroke='#2A2433' stroke-width='1.1'/%3E%3Cpath d='M13 20 a11 11 0 0 1 22 0' fill='#A9BCD9' stroke='#2A2433' stroke-width='1.1'/%3E%3Cpath d='M17 20 a7 7 0 0 1 14 0' fill='none' stroke='#2A2433' stroke-width='1.1'/%3E%3Cpath d='M21 20 a3 3 0 0 1 6 0' fill='none' stroke='#2A2433' stroke-width='1.1'/%3E%3Cpath d='M37 20 a11 11 0 0 1 22 0' fill='#E7A9B4' stroke='#2A2433' stroke-width='1.1'/%3E%3Cpath d='M41 20 a7 7 0 0 1 14 0' fill='none' stroke='#2A2433' stroke-width='1.1'/%3E%3Cpath d='M45 20 a3 3 0 0 1 6 0' fill='none' stroke='#2A2433' stroke-width='1.1'/%3E%3C/svg%3E");
 }
-.hero-kanji {
-  position: absolute;
-  font-family: 'Noto Serif JP', serif;
-  font-size: clamp(180px, 30vw, 380px);
-  font-weight: 300;
-  color: rgba(255,255,255,0.12);
-  letter-spacing: -0.02em;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  white-space: nowrap;
-  pointer-events: none;
-  user-select: none;
-}
-.hero-rule {
-  width: 1px;
-  height: 80px;
-  background: var(--red);
-  margin-bottom: 40px;
-  animation: growLine 1s ease forwards;
-  transform-origin: top;
-}
-@keyframes growLine { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{background:var(--mist);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.025em;line-height:1.08}
+h2{font-size:clamp(28px,4vw,44px);font-weight:700;max-width:18ch}
+.sec{padding:96px 0}
+.sec-head{margin-bottom:44px;display:grid;gap:16px}
+.sec-head p{color:var(--ink-2);max-width:56ch}
+.band{height:22px;background:var(--band) repeat-x left center/48px 22px}
 
-.hero-eyebrow {
-  font-family: var(--mono);
-  font-size: 11px;
-  letter-spacing: 0.25em;
-  color: var(--red);
-  text-transform: uppercase;
-  margin-bottom: 28px;
-  opacity: 0;
-  animation: up 0.8s 0.3s ease forwards;
-}
-.hero-title {
-  font-family: var(--serif);
-  font-size: clamp(48px, 8vw, 96px);
-  font-weight: 400;
-  color: var(--white);
-  text-align: center;
-  line-height: 1.05;
-  letter-spacing: -0.01em;
-  margin-bottom: 32px;
-  opacity: 0;
-  animation: up 0.9s 0.5s ease forwards;
-}
-.hero-title em {
-  font-style: italic;
-  color: rgba(250,247,242,0.45);
-}
-.hero-meta {
-  display: flex;
-  gap: 40px;
-  flex-wrap: wrap;
-  justify-content: center;
-  opacity: 0;
-  animation: up 0.8s 0.8s ease forwards;
-}
-.hero-meta-item { text-align: center; }
-.hero-meta-item .val {
-  font-family: var(--serif);
-  font-size: 28px;
-  font-weight: 400;
-  color: var(--white);
-  display: block;
-  line-height: 1;
-}
-.hero-meta-item .lbl {
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.2em;
-  color: var(--muted);
-  text-transform: uppercase;
-  margin-top: 4px;
-  display: block;
-}
-.hero-sep {
-  width: 1px;
-  height: 40px;
-  background: rgba(250,247,242,0.15);
-  align-self: center;
-}
-.scroll-hint {
-  position: absolute;
-  bottom: 36px;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  opacity: 0;
-  animation: up 0.8s 1.4s ease forwards;
-}
-.scroll-hint::after {
-  content: '';
-  display: block;
-  width: 1px;
-  height: 36px;
-  background: var(--muted);
-  animation: scrollPulse 2s ease infinite;
-}
-@keyframes scrollPulse {
-  0%, 100% { opacity: 0.3; transform: scaleY(1); }
-  50% { opacity: 1; transform: scaleY(0.6); }
-}
-@keyframes up { from { opacity:0; transform: translateY(20px); } to { opacity:1; transform: translateY(0); } }
+/* кнопки */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 30px;border-radius:999px;background:var(--ink);color:var(--shell);font:500 16px/1 var(--body);text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{background:#2A2433;transform:translateY(-1px)}
+.btn-light{background:var(--shell);color:var(--ink)}
+.btn-light:hover{background:#fff}
 
-/* mobile hero */
-@media (max-width: 768px) {
-  .hero-sep { display: none; }
+/* навигация */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s;color:var(--shell)}
+.nav.solid{background:rgba(244,238,240,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 22px;display:flex;align-items:center;gap:24px}
+.logo{font:700 17px/1 var(--display);text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.nav-links{display:flex;gap:6px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{white-space:nowrap;text-decoration:none;font-size:15px;padding:8px 14px;border-radius:999px;transition:background .2s}
+.nav-links a:hover{background:rgba(255,255,255,.18)}
+.nav.solid .nav-links a:hover{background:var(--lagoon-lt)}
+.nav-links a.cta{background:var(--shell);color:var(--ink)}
+.nav.solid .nav-links a.cta{background:var(--ink);color:var(--shell)}
+@media (max-width:760px){
+  .nav-in{flex-wrap:wrap;gap:8px 16px;padding:12px 16px 10px}
+  .nav-links{margin-left:0;width:100%}
+  .nav-links{gap:4px}
+  .nav-links a{flex:1 1 auto;text-align:center;font-size:13px;padding:7px 6px;background:rgba(255,255,255,.16)}
+  .nav.solid .nav-links a{background:var(--shell)}
+  .nav-links a.cta{display:none}
 }
 
-/* ── INTRO ── */
-.intro {
-  background: var(--white);
-  color: var(--black);
-  padding: 100px 60px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
-  align-items: center;
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;color:var(--shell);isolation:isolate}
+.hero-img{position:absolute;inset:0;z-index:-2;object-position:50% 62%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(42,36,51,.4) 0%,rgba(42,36,51,.1) 30%,rgba(42,36,51,.25) 55%,rgba(42,36,51,.7) 100%)}
+.hero-in{padding-bottom:40px;padding-top:150px}
+@media (min-width:1000px){.hero .hero-in h1{font-size:clamp(72px,7.4vw,120px);max-width:none}.hero .hero-sub{max-width:44ch}}
+.hero-kicker{font-size:16px;margin-bottom:18px;opacity:.95}
+.hero h1{font-size:clamp(48px,11.5vw,150px);max-width:9ch;font-weight:700;letter-spacing:-.045em;line-height:.92;margin-left:-.03em}
+.hero-sub{font-size:clamp(18px,2.4vw,24px);margin-top:18px;max-width:30ch;line-height:1.35}
+.facts{position:relative;background:var(--shell);color:var(--ink);border-radius:22px 22px 0 0;margin-top:36px}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr) auto;align-items:center}
+.fact{padding:22px 24px;border-right:1px solid var(--line)}
+.fact b{display:block;font:700 clamp(17px,1.75vw,22px)/1.15 var(--display);letter-spacing:-.02em;white-space:nowrap}
+.fact span{font-size:14px;color:var(--ink-2)}
+.facts .btn{margin:0 22px}
+@media (max-width:860px){
+  .facts-grid{grid-template-columns:1fr 1fr}
+  .fact:nth-child(2){border-right:0}
+  .fact:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .facts .btn{grid-column:1/-1;margin:16px}
 }
-.intro-text {}
-.intro-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.25em; color: var(--red); text-transform: uppercase; margin-bottom: 20px; }
-.intro-headline {
-  font-family: var(--serif);
-  font-size: clamp(28px, 3.5vw, 44px);
-  font-weight: 400;
-  line-height: 1.15;
-  margin-bottom: 28px;
-  letter-spacing: -0.01em;
+.facts + .band{background-color:var(--shell)}
+
+.hero>.wrap{width:100%}
+/* интро */
+.intro{background:var(--shell);padding:84px 0 96px}
+.intro-grid{display:grid;grid-template-columns:5fr 6fr;gap:48px;align-items:start}
+.intro h2{font-size:clamp(26px,3.2vw,38px)}
+.intro p{font-size:19px;line-height:1.65;max-width:58ch}
+.intro p+p{margin-top:18px}
+@media (max-width:860px){.intro-grid{grid-template-columns:1fr;gap:24px}}
+
+/* галерея */
+.gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:10px}
+.g-item{position:relative;overflow:hidden;border-radius:16px;background:var(--lagoon-lt)}
+.g-item img{transition:transform .6s}
+.g-item:hover img{transform:scale(1.04)}
+.g-1{grid-column:span 3;grid-row:span 3}.g-2{grid-column:span 3;grid-row:span 2}
+.g-3{grid-column:span 2}.g-4{grid-column:span 1}
+.g-5,.g-6,.g-7{grid-column:span 2;grid-row:span 2}
+.g-8,.g-9{grid-column:span 3;grid-row:span 2}
+.car-ctl{display:none}
+@media (max-width:860px){
+  .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -22px;padding:0 22px;scrollbar-width:none}
+  .gal::-webkit-scrollbar{display:none}
+  .g-item{flex:0 0 86%;aspect-ratio:3/4;scroll-snap-align:center}
+  .car-ctl{display:flex}
 }
-.intro-body { font-size: 15px; line-height: 1.8; color: #4a4540; }
-.intro-visual {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-.intro-kv-list {
-  display: flex;
-  flex-direction: column;
-}
-.intro-kv {
-  display: flex;
-  align-items: baseline;
-  gap: 24px;
-  padding: 28px 0;
-}
-.intro-kv-val {
-  font-family: var(--serif);
-  font-size: clamp(40px, 4.5vw, 60px);
-  font-weight: 400;
-  color: var(--black);
-  line-height: 1;
-  min-width: 130px;
-  flex-shrink: 0;
-  letter-spacing: -0.02em;
-}
-.intro-kv-lbl {
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.2em;
-  color: var(--muted);
-  text-transform: uppercase;
-  line-height: 1.5;
-}
-.intro-kv-divider {
-  height: 1px;
-  background: rgba(10,9,8,0.12);
-}
-.intro-kv:first-child {
-  padding-top: 0;
-}
-.intro-kv:last-child {
-  padding-bottom: 0;
+.car-ctl{align-items:center;justify-content:space-between;margin-top:16px}
+.car-btns{display:flex;gap:8px}
+.circ{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;background:var(--shell);transition:background .2s}
+.circ:hover{background:#fff}
+.circ svg{width:18px;height:18px;stroke:var(--ink);fill:none;stroke-width:1.8}
+.count{font:700 15px/1 var(--display);color:var(--ink-2);font-variant-numeric:tabular-nums}
+
+/* почему */
+.why{background:var(--lagoon-lt)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 20px}
+.why-card .why-ph{aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden;margin-bottom:16px;background:var(--lagoon)}
+.why-card:nth-child(even) .why-ph{border-radius:18px 18px 999px 999px}
+.why-card h3{font-size:19px;margin-bottom:6px}
+.why-card p{font-size:15.5px;color:var(--ink-2)}
+@media (max-width:860px){
+  .why-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -22px;padding:0 22px;scroll-padding:0 22px;gap:16px;scrollbar-width:none}
+  .why-grid::-webkit-scrollbar{display:none}
+  .why-card{flex:0 0 72%;scroll-snap-align:start}
 }
 
-/* ── MOMENTS (full-bleed stories) ── */
-.moment {
-  position: relative;
-  height: 80vh;
-  min-height: 500px;
-  display: flex;
-  align-items: flex-end;
-  overflow: hidden;
-}
-.moment-bg {
-  position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  width: 100%; height: 100%;
-  overflow: hidden;
-}
-.moment-bg img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  object-position: center;
-  display: block;
-  -webkit-transition: -webkit-transform 8s ease;
-  transition: transform 8s ease;
-}
-.moment:hover .moment-bg img { -webkit-transform: scale(1.04); transform: scale(1.04); }
-.moment-overlay {
-  position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  width: 100%; height: 100%;
-  background: linear-gradient(to top, rgba(10,9,8,0.95) 0%, rgba(10,9,8,0.45) 60%, rgba(10,9,8,0.2) 100%);
-}
-.moment-content {
-  position: relative;
-  padding: 60px;
-  max-width: 680px;
-}
-.moment-tag {
-  font-family: var(--mono); font-size: 10px; letter-spacing: 0.25em;
-  color: var(--gold); text-transform: uppercase; margin-bottom: 16px; display: block;
-}
-.moment-title {
-  font-family: var(--serif); font-size: clamp(28px, 4vw, 52px);
-  font-weight: 400; line-height: 1.1; margin-bottom: 20px;
-  letter-spacing: -0.01em;
-}
-.moment-story {
-  font-size: 15px; font-weight: 300; line-height: 1.75;
-  color: rgba(250,247,242,0.75); max-width: 500px;
-}
-.moment-date {
-  margin-top: 24px;
-  font-family: var(--mono); font-size: 10px; letter-spacing: 0.2em;
-  color: rgba(250,247,242,0.4); text-transform: uppercase;
-}
+/* маршрут */
+.route-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:36px}
+.route-top .car-ctl{display:flex;margin:0;gap:18px}
+.days{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 22px 8px;scroll-padding:0 22px;scrollbar-width:none;max-width:calc(var(--wrap) + 44px);margin:0 auto}
+.days::-webkit-scrollbar{display:none}
+.day{flex:0 0 min(380px,82vw);scroll-snap-align:start;background:var(--shell);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.day-ph{position:relative;aspect-ratio:4/3;background:var(--lagoon-lt);overflow:hidden;flex:none}
+.day-ph img{position:absolute;inset:0}
+.day-villa{position:absolute;left:14px;top:14px;background:rgba(251,248,243,.92);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:500}
+.day-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.day-head{display:flex;align-items:baseline;gap:14px;margin-bottom:10px}
+.day-n{font:700 44px/1 var(--display);letter-spacing:-.04em}
+.day-date{color:var(--ink-2);font-size:15px}
+.day h3{font-size:21px;margin-bottom:10px}
+.day p{font-size:15.5px;color:var(--ink-2)}
+.day-high{margin-top:auto;padding-top:18px}
+.day .day-high{color:var(--ink);display:flex;gap:10px;align-items:flex-start;background:var(--apricot-lt);border-radius:14px;padding:12px 14px;margin-top:auto}
+.day-body > p:not(.day-high){margin-bottom:18px}
+.day-high svg{flex:0 0 18px;height:18px;fill:var(--ink);margin-top:2px}
+.day-high b{font-weight:600}
+.route-note{margin-top:22px;color:var(--ink-2);font-size:15px}
+.route-dots{display:flex;gap:6px;justify-content:center;margin-top:18px}
+.route-dots i{width:8px;height:8px;border-radius:50%;background:var(--line);transition:background .2s,width .2s}
+.route-dots i.on{background:var(--ink);width:22px;border-radius:4px}
+@media (max-width:760px){.route-top .car-ctl{display:none}}
 
-/* ── TWO-UP GRID ── */
-.two-up {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+/* виллы */
+.stay{background:var(--shell)}
+.villa{display:grid;grid-template-columns:5fr 7fr;gap:44px;align-items:center;padding:44px 0;border-top:1px solid var(--line)}
+.villa:first-of-type{border-top:0}
+.villa-txt h3{font-size:clamp(26px,3.4vw,36px);font-weight:700;margin-bottom:6px}
+.villa-when{color:var(--ink-2);margin-bottom:18px}
+.villa-txt p+p{margin-top:12px}
+.villa-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.villa-tags span{padding:7px 13px;border-radius:999px;font-size:14px;background:var(--fynbos-lt)}
+.vg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;scrollbar-width:none;border-radius:18px}
+.vg::-webkit-scrollbar{display:none}
+.vg-item{flex:0 0 100%;aspect-ratio:3/2;scroll-snap-align:center;overflow:hidden;border-radius:18px;background:var(--lagoon-lt)}
+.vg-item img{transition:transform .6s}.vg-item:hover img{transform:scale(1.03)}
+.yg-ctl{display:flex!important;margin-top:14px}
+@media (max-width:860px){
+  .villa{grid-template-columns:1fr;gap:22px}
+  .vg{margin:0 -22px;padding:0 22px;scroll-padding:0 22px;border-radius:0}
+  .vg-item{flex:0 0 86%;scroll-snap-align:start;border-radius:16px}
 }
-.mini-moment {
-  position: relative;
-  height: 60vh;
-  min-height: 380px;
-  display: flex;
-  align-items: flex-end;
-  overflow: hidden;
-}
-.mini-moment-bg {
-  position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  width: 100%; height: 100%;
-  overflow: hidden;
-}
-.mini-moment-bg img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  object-position: center;
-  display: block;
-  -webkit-transition: -webkit-transform 8s ease;
-  transition: transform 8s ease;
-}
-.mini-moment:hover .mini-moment-bg img { -webkit-transform: scale(1.06); transform: scale(1.06); }
-.mini-moment-overlay {
-  position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  width: 100%; height: 100%;
-  background: linear-gradient(to top, rgba(10,9,8,0.95) 0%, rgba(10,9,8,0.5) 55%, rgba(10,9,8,0.2) 100%);
-}
-.mini-content {
-  position: relative;
-  padding: 36px 32px;
-}
-.mini-tag { font-family: var(--mono); font-size: 9px; letter-spacing: 0.25em; color: var(--gold); text-transform: uppercase; margin-bottom: 10px; display: block; }
-.mini-title { font-family: var(--serif); font-size: clamp(20px, 2.5vw, 30px); font-weight: 400; line-height: 1.15; margin-bottom: 12px; }
-.mini-text { font-size: 13px; font-weight: 300; color: rgba(250,247,242,0.65); line-height: 1.65; }
-.mini-date { margin-top: 14px; font-family: var(--mono); font-size: 9px; letter-spacing: 0.15em; color: rgba(250,247,242,0.35); text-transform: uppercase; }
+.rooms{background:var(--apricot-lt);border-radius:20px;padding:22px 26px;margin:28px 0 40px;display:flex;gap:18px;align-items:center;font-size:17px}
+.rooms b{font-weight:600}
+.info{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.info-i{border:1px solid var(--line);border-radius:20px;padding:22px}
+.info-i svg{width:30px;height:30px;stroke:var(--ink);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.info-i h3{font-size:17px;margin-bottom:6px}
+.info-i p{font-size:15px;color:var(--ink-2)}
+@media (max-width:860px){.info{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.info{grid-template-columns:1fr;gap:10px}.info-i{display:grid;grid-template-columns:30px 1fr;column-gap:14px;padding:18px}.info-i svg{grid-row:span 2;margin:0}}
 
-/* ── TEXT STORY (dark bg, centered) ── */
-.story-text {
-  background: var(--black);
-  padding: 100px 60px;
-  text-align: center;
-  max-width: 760px;
-  margin: 0 auto;
-}
-.story-text .s-quote {
-  font-family: var(--serif);
-  font-size: clamp(22px, 3vw, 36px);
-  font-style: italic;
-  font-weight: 400;
-  line-height: 1.4;
-  color: rgba(250,247,242,0.85);
-  margin-bottom: 24px;
-}
-.story-text .s-body {
-  font-size: 15px; line-height: 1.85;
-  color: rgba(250,247,242,0.5);
-}
-.story-divider {
-  width: 40px; height: 1px; background: var(--red); margin: 0 auto 32px;
-}
+/* организатор */
+.org{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:start;max-width:980px;margin-bottom:56px}
+.org p+p{margin-top:12px}
+.wm-h{font-size:clamp(22px,2.6vw,28px);margin-bottom:20px}
+.org-ph{width:240px;height:240px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 8px var(--shell),0 0 0 9px var(--line)}
+.org h2{margin-bottom:6px}
+.org-role{color:var(--ink-2);margin-bottom:18px}
+.org-role a{text-decoration-color:var(--protea);text-underline-offset:3px}
+.org p{max-width:56ch}
+@media (max-width:700px){.org{grid-template-columns:1fr;gap:24px}.org-ph{width:160px;height:160px}}
 
-/* ── TIMELINE ── */
-.timeline-section {
-  background: var(--cream);
-  color: var(--black);
-  padding: 100px 60px;
-}
-.tl-header { margin-bottom: 60px; }
-.tl-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.25em; color: var(--red); text-transform: uppercase; margin-bottom: 16px; }
-.tl-title { font-family: var(--serif); font-size: clamp(32px, 4vw, 52px); font-weight: 400; letter-spacing: -0.01em; }
+/* стоимость */
+.price{background:var(--mist)}
+#faq{background:var(--shell)}
+.price-top{display:grid;grid-template-columns:auto 1fr;gap:20px 48px;align-items:end;margin-bottom:40px}
+.price-num{font:700 clamp(60px,10vw,120px)/.9 var(--display);letter-spacing:-.045em}
+.price-meta{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:10px}
+.pill{padding:8px 14px;border-radius:999px;background:var(--shell);font-size:15px}
+.price-sub{color:var(--ink-2);grid-column:1/-1;margin-top:-6px}
+.inc{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.inc-box{border-radius:22px;padding:28px}
+.inc-box.yes{background:var(--fynbos-lt)}
+.inc-box.no{background:var(--protea-lt)}
+.inc-box h3{font-size:19px;margin-bottom:16px}
+.inc-box ul{list-style:none;display:grid;gap:10px}
+.inc-box li{display:flex;justify-content:space-between;gap:16px;padding-bottom:10px;border-bottom:1px solid var(--line);font-size:16px}
+.inc-box li:last-child{border-bottom:0;padding-bottom:0}
+.inc-box li span{color:var(--ink-2);white-space:nowrap}
+.terms{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.term{border:1px solid var(--line);border-radius:20px;padding:22px}
+.term h3{font-size:16px;margin-bottom:8px}
+.term p{font-size:15px;color:var(--ink-2)}
+@media (max-width:860px){.price-top{grid-template-columns:1fr}.inc,.terms{grid-template-columns:1fr}}
 
-.tl-row {
-  display: grid;
-  grid-template-columns: 100px 1px 1fr;
-  gap: 0 32px;
-  margin-bottom: 0;
-  opacity: 0;
-  transform: translateX(-16px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
-}
-.tl-row.vis { opacity: 1; transform: translateX(0); }
+/* faq */
+.faq-list{max-width:820px}
+.faq-i{border-top:1px solid var(--line)}
+.faq-i:last-child{border-bottom:1px solid var(--line)}
+.faq-i summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font:700 18px/1.35 var(--display);position:relative}
+.faq-i summary::-webkit-details-marker{display:none}
+.faq-i summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:14px;margin-top:-10px;border-right:1.6px solid var(--ink);border-bottom:1.6px solid var(--ink);transform:rotate(45deg);transition:transform .25s}
+.faq-i[open] summary::after{transform:rotate(225deg);margin-top:-3px}
+.faq-i p{padding:0 44px 24px 0;color:var(--ink-2);max-width:64ch}
 
-.tl-date-col {
-  padding: 20px 0;
-  text-align: right;
-}
-.tl-day { font-family: var(--serif); font-size: 28px; font-weight: 400; line-height: 1; color: var(--black); }
-.tl-mon { font-family: var(--mono); font-size: 9px; letter-spacing: 0.2em; color: var(--muted); text-transform: uppercase; margin-top: 4px; }
-.tl-line-col {
-  display: flex; flex-direction: column; align-items: center;
-}
-.tl-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--red); flex-shrink: 0; margin-top: 26px; }
-.tl-vline { flex: 1; width: 1px; background: rgba(10,9,8,0.12); }
-.tl-row:last-child .tl-vline { display: none; }
+/* запись */
+.book{background:var(--ink);color:var(--shell);padding:96px 0 0}
+.book h2{max-width:18ch}
+.book .sec-head p{color:rgba(251,248,243,.75)}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s;margin-bottom:48px}
+.steps li{counter-increment:s;border-top:1px solid rgba(251,248,243,.25);padding-top:18px}
+.steps li::before{content:counter(s);display:block;font:700 40px/1 var(--display);margin-bottom:12px;color:var(--apricot)}
+.steps h3{font-size:17px;margin-bottom:6px}
+.steps p{font-size:15px;color:rgba(251,248,243,.72)}
+.step-btn{margin-top:16px;padding:13px 22px;font-size:15px}
+.steps{margin-bottom:72px}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.book-cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;padding-bottom:72px}
+.book-cta .pill{background:rgba(251,248,243,.1);color:var(--shell)}
+.book .band{opacity:.95}
+footer{background:var(--ink);color:rgba(251,248,243,.7);padding:28px 0 40px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--shell)}
 
-.tl-body { padding: 18px 0 28px; }
-.tl-city { font-family: var(--mono); font-size: 9px; letter-spacing: 0.2em; color: var(--red); text-transform: uppercase; margin-bottom: 4px; }
-.tl-event { font-family: var(--serif); font-size: 18px; font-weight: 400; margin-bottom: 8px; line-height: 1.3; }
-.tl-desc { font-size: 13px; color: #5a5248; line-height: 1.65; }
-.tl-badge { display: none; }
-.tl-badge.special { background: rgba(181,41,28,0.1); color: var(--red); }
-.tl-badge.nature { background: rgba(57,130,80,0.12); color: #2d6b3e; }
-.tl-badge.culture { background: rgba(127,119,221,0.12); color: #534AB7; }
-.tl-badge.hp { background: rgba(196,147,63,0.15); color: #8a5e1a; }
+/* зачем я это делаю */
+.why-me{background:var(--shell)}
+.wm-top{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:start;margin-bottom:44px}
+.wm-lead{font-size:20px;line-height:1.6;max-width:60ch}
+.wm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.wm-i{border-radius:22px;padding:28px;background:var(--fynbos-lt)}
+.wm-i h3{font-size:20px;margin-bottom:10px}
+.wm-i p{font-size:16px;color:var(--ink-2)}
+.wm-final{font:700 clamp(24px,3.2vw,36px)/1.2 var(--display);letter-spacing:-.025em;margin-top:56px;max-width:22ch}
+@media (max-width:860px){.wm-top,.wm-grid{grid-template-columns:1fr;gap:18px}.wm-lead{font-size:18px}}
 
-/* ── PRACTICAL ── */
-.practical {
-  background: var(--black);
-  padding: 80px 60px;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 1px;
-  background-color: rgba(250,247,242,0.08);
+.car-mob{display:none}
+@media (max-width:860px){.car-mob{display:flex;margin-top:18px}}
+/* другие туры — как на главной */
+.tours{background:var(--mist)}
+.tour-grid{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -22px;padding:0 22px;scroll-padding:0 22px}
+.tour-grid::-webkit-scrollbar{display:none}
+.tour-grid .card{flex:0 0 clamp(240px,calc((100% - 32px)/3.3),330px);scroll-snap-align:start}
+.tours-ctl{display:flex!important;margin-top:18px}
+.card{position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;isolation:isolate;background:var(--ink);cursor:pointer;text-decoration:none}
+.card .c-ph{position:absolute;inset:0;z-index:-1}
+.card .c-ph img{position:absolute;inset:0;transition:transform .7s}
+.card:hover .c-ph img{transform:scale(1.04)}
+.card .c-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,40,.3),rgba(15,30,40,0) 28%,rgba(15,30,40,.1) 48%,rgba(15,30,40,.8))}
+.c-date{position:absolute;left:12px;top:12px;z-index:2;background:rgba(251,248,243,.94);color:var(--ink);border-radius:999px;padding:6px 11px;font-size:13px;font-weight:600;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.c-date::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.c-price{position:absolute;left:12px;top:50px;z-index:2;background:var(--ink);color:var(--shell);border-radius:999px;padding:6px 11px;font-size:13px;font-weight:600}
+.c-body{padding:18px}
+.c-body h3{font-size:24px;letter-spacing:-.03em;line-height:1.05}
+.c-body p{font-size:14.5px;line-height:1.4;color:rgba(255,255,255,.88);margin-top:6px}
+.c-foot{display:flex;align-items:center;gap:10px;margin-top:14px}
+.c-btn{background:var(--shell);color:var(--ink);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:600}
+.c-soon{background:rgba(15,30,40,.35);border:1px solid rgba(255,255,255,.55);color:#fff;border-radius:999px;padding:9px 14px;font-size:14px;font-weight:600}
+@media (max-width:860px){
+  .tour-grid{gap:10px}
+  .tour-grid .card{flex-basis:clamp(210px,40%,280px);border-radius:18px}
+  .c-body{padding:14px}
+  .c-body h3{font-size:20px}
+  .c-body p{display:none}
+  .c-btn,.c-soon{font-size:13px;padding:8px 12px}
+  .c-foot{margin-top:10px}
+  .c-date{font-size:12px;padding:5px 10px;left:10px;top:10px}
+  .c-price{font-size:12px;padding:5px 10px;left:10px;top:44px}
 }
-.prac-cell {
-  background: var(--black);
-  padding: 36px 28px;
+@media (max-width:600px){.tour-grid .card{flex-basis:64%}}
+/* яхта */
+.yacht-grid{display:grid;grid-template-columns:5fr 7fr;gap:44px;align-items:center;margin-bottom:40px}
+.yg-wrap{min-width:0}
+.yacht-note{margin-top:16px;font-size:15px;color:var(--ink-2)}
+@media (max-width:860px){.yacht-grid{grid-template-columns:1fr;gap:22px}}
+.co{display:block;margin-top:22px;padding:14px 18px;border-radius:18px;background:var(--lagoon-lt);max-width:56ch}
+/* планшет: карточки поменьше */
+@media (min-width:600px) and (max-width:860px){
+  .g-item{flex:0 0 44%}
+  .why-card{flex:0 0 38%}
+  .vg-item{flex:0 0 62%}
+  .day{flex:0 0 340px}
 }
-.prac-icon { font-size: 22px; margin-bottom: 14px; }
-.prac-title { font-family: var(--mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
-.prac-body { font-size: 13px; line-height: 1.75; color: rgba(250,247,242,0.5); }
-.prac-body strong { color: rgba(250,247,242,0.85); font-weight: 400; }
+/* потолок ширины карточек в каруселях на узких экранах */
+@media (max-width:860px){
+  .g-item{flex-basis:min(86%,320px)!important}
+  .why-card{flex-basis:min(78%,280px)!important}
+  .vg-item{flex-basis:min(82%,400px)!important}
+}
+@media (min-width:600px) and (max-width:860px){
+  .g-item{flex-basis:min(44%,320px)!important}
+  .why-card{flex-basis:min(38%,280px)!important}
+}
+.lang{display:inline-flex;gap:2px;font-size:13px;font-weight:600;line-height:1}.lang a{padding:6px 9px;border-radius:999px;text-decoration:none;color:inherit;opacity:.7;border:1px solid transparent}.lang a[aria-current]{opacity:1;border-color:currentColor}.lang a:hover{opacity:1}
+@media (max-width:760px){.nav-in .lang{margin-left:auto}}
+/* мобильная кнопка */
+.mcta{position:fixed;left:16px;right:16px;bottom:max(14px,env(safe-area-inset-bottom));z-index:40;transform:translateY(140%);transition:transform .35s;display:none}
+.mcta.on{transform:none}
+.mcta .btn{width:100%;box-shadow:0 10px 30px rgba(42,36,51,.25)}
+@media (max-width:760px){.mcta{display:block}}
 
-/* ── CTA ── */
-.cta {
-  background: var(--red);
-  padding: 80px 60px;
-  text-align: center;
-}
-.cta-title { font-family: var(--serif); font-size: clamp(32px, 5vw, 64px); font-weight: 400; color: var(--white); margin-bottom: 20px; letter-spacing: -0.01em; }
-.cta-sub { font-size: 15px; font-weight: 300; color: rgba(250,247,242,0.75); line-height: 1.7; max-width: 500px; margin: 0 auto 40px; }
-.cta-detail { font-family: var(--mono); font-size: 11px; letter-spacing: 0.2em; color: rgba(250,247,242,0.55); }
+/* лайтбокс */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(14,30,38,.94);display:none;flex-direction:column}
+.lb.open{display:flex}
+.lb-top{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;color:var(--shell)}
+.lb-stage{flex:1;display:flex;align-items:center;justify-content:center;padding:0 64px 24px;min-height:0;touch-action:pan-y}
+.lb-stage img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:8px}
+.lb .circ{background:rgba(251,248,243,.1);border-color:rgba(251,248,243,.2)}
+.lb .circ svg{stroke:var(--shell)}
+.lb-prev,.lb-next{position:absolute;top:50%;margin-top:-23px}
+.lb-prev{left:12px}.lb-next{right:12px}
+.lb .count{color:var(--shell)}
+@media (max-width:700px){.lb-stage{padding:0 8px 24px}.lb-prev,.lb-next{top:auto;bottom:18px}.lb-prev{left:calc(50% - 56px)}.lb-next{right:calc(50% - 56px)}.lb-stage{padding-bottom:84px}}
 
-.intro--single {
-  grid-template-columns: 1fr;
-  display: block;
-  padding: 100px 60px;
-}
-.intro--single .intro-text {
-  max-width: 680px;
-}
-.intro--single .intro-headline {
-  font-size: clamp(32px, 4vw, 52px);
-}
-.intro--single .intro-body {
-  font-size: 16px;
-}
 
-/* ── DEADLINE ── */
-.deadline-section {
-  background: var(--black);
-  padding: 0 60px 100px;
-  position: relative;
-}
+.fact b.soon{color:var(--ink)}
+.facts-grid .fact:nth-child(4) b{font-size:clamp(16px,1.6vw,20px)}
+.plan{background:var(--lagoon-lt)}
+.stops{list-style:none;max-width:920px}
+.stops li{display:grid;grid-template-columns:150px 1fr;gap:6px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.stops li:last-child{border-bottom:1px solid var(--line)}
+.stops b{font:700 19px/1.3 var(--display);letter-spacing:-.02em}
+.stops small{display:block;font:400 14px/1.4 var(--body);color:var(--ink-2);margin-top:2px}
+.stops p{color:var(--ink-2);font-size:16.5px}
+@media (max-width:600px){.stops li{grid-template-columns:1fr}}
+.pilot{display:flex;gap:14px;align-items:flex-start;margin-top:26px;padding:16px 20px;border-radius:18px;background:var(--apricot-lt);max-width:58ch;font-size:16px}
+.pilot svg{flex:0 0 22px;height:22px;stroke:var(--ink);fill:none;stroke-width:1.6;margin-top:2px}
+.book .steps{grid-template-columns:repeat(3,1fr)}
+@media (max-width:860px){.book .steps{grid-template-columns:1fr}}
+.why-me .org + .org{margin-top:-8px}
+.hero-img.illu{object-position:50% 40%}
 
-.deadline-inner {
-  max-width: 640px;
-  margin: 0 auto;
-  border: 1px solid rgba(196,147,63,0.22);
-  padding: 64px 60px;
-  text-align: center;
-  position: relative;
-}
-.deadline-inner::before,
-.deadline-inner::after {
-  content: '';
-  position: absolute;
-  width: 20px;
-  height: 20px;
-  border-color: var(--gold);
-  border-style: solid;
-  opacity: 0.6;
-}
-.deadline-inner::before {
-  top: -1px; left: -1px;
-  border-width: 2px 0 0 2px;
-}
-.deadline-inner::after {
-  bottom: -1px; right: -1px;
-  border-width: 0 2px 2px 0;
-}
-.deadline-label {
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.3em;
-  color: var(--red);
-  text-transform: uppercase;
-  margin-bottom: 28px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-}
-.deadline-label::before,
-.deadline-label::after {
-  content: '';
-  width: 32px;
-  height: 1px;
-  background: var(--red);
-  opacity: 0.4;
-}
-.deadline-title {
-  font-family: var(--serif);
-  font-size: clamp(24px, 3vw, 36px);
-  font-weight: 400;
-  color: var(--white);
-  line-height: 1.3;
-  letter-spacing: -0.01em;
-  margin-bottom: 8px;
-}
-.deadline-date {
-  font-family: var(--serif);
-  font-size: clamp(28px, 3.5vw, 42px);
-  font-style: italic;
-  color: var(--gold);
-  line-height: 1.2;
-  margin-bottom: 32px;
-  display: block;
-}
-.deadline-rule {
-  width: 1px;
-  height: 32px;
-  background: rgba(196,147,63,0.25);
-  margin: 0 auto 28px;
-}
-.deadline-body {
-  font-size: 14px;
-  font-weight: 300;
-  color: rgba(250,247,242,0.45);
-  line-height: 1.9;
-  max-width: 440px;
-  margin: 0 auto;
-}
-
-@media (max-width: 768px) {
-  .deadline-section { padding: 0 24px 80px; }
-  .deadline-inner { padding: 48px 32px; }
-  .deadline-bridge { height: 60px; }
-}
-
-footer {
-  background: #050403;
-  padding: 40px 60px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 16px;
-}
-.footer-jp { font-size: 28px; color: rgba(250,247,242,0.08); letter-spacing: 0.1em; }
-.footer-copy { font-family: var(--mono); font-size: 10px; letter-spacing: 0.15em; color: rgba(250,247,242,0.25); }
-
-/* Responsive */
-@media (max-width: 768px) {
-  .intro { grid-template-columns: 1fr; padding: 60px 24px; gap: 40px; }
-  .two-up { grid-template-columns: 1fr; }
-  .hero-content, .moment-content { padding: 40px 24px 60px; }
-  .moment { height: 70vh; min-height: 420px; }
-  .mini-moment { height: 55vh; min-height: 320px; }
-  .mini-title { font-size: 22px; }
-  .mini-text { font-size: 13px; }
-  .mini-content { padding: 24px 20px; }
-  .timeline-section, .story-text { padding: 60px 24px; }
-  .tl-row { grid-template-columns: 72px 1px 1fr; gap: 0 16px; }
-  footer { padding: 32px 24px; }
-  .practical { padding: 0; }
-  .pricing-grid { grid-template-columns: 1fr !important; }
-}
 </style>
 </head>
 <body>
 
-<!-- HERO -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="logo" href="https://thecrew-trips.github.io/">The Crew</a>
+    <span class="lang"><a aria-current="page">RU</a><a href="en/" hreflang="en">EN</a></span>
+    <nav class="nav-links" aria-label="Разделы">
+      <a href="#about">О поездке</a>
+      <a href="#plan">План</a>
+      <a href="#organizer">Организатор</a>
+      <a href="#book" class="cta">В лист ожидания</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
 <section class="hero">
-  <div class="hero-kanji">日本</div>
-  <div class="hero-rule"></div>
-  <div class="hero-eyebrow">Авторский тур · Ноябрь 2026</div>
-  <h1 class="hero-title">Япония<br><em>по-настоящему</em></h1>
-  <div class="hero-meta">
-    <div class="hero-meta-item">
-      <span class="val">13</span>
-      <span class="lbl">дней</span>
-    </div>
-    <div class="hero-sep"></div>
-    <div class="hero-meta-item">
-      <span class="val">≤8</span>
-      <span class="lbl">человек</span>
-    </div>
-    <div class="hero-sep"></div>
-    <div class="hero-meta-item">
-      <span class="val">16–28</span>
-      <span class="lbl">ноября</span>
-    </div>
-    <div class="hero-sep"></div>
-    <div class="hero-meta-item">
-      <span class="val">6</span>
-      <span class="lbl">городов</span>
-    </div>
+  <picture><source media="(max-width: 700px)" srcset="assets/img/hero-m-s.webp 700w, assets/img/hero-m.webp 1200w" sizes="100vw"><img class="hero-img" src="assets/img/hero-s.webp" srcset="assets/img/hero-s.webp 1000w, assets/img/hero.webp 2000w" sizes="100vw" alt="Пагода Ясака и вечерняя улочка Киото" loading="eager" decoding="async"></picture>
+  <div class="wrap hero-in">
+    <p class="hero-kicker">Авторский тур The Crew</p>
+    <h1>Япония</h1>
+    <p class="hero-sub">Старый Киото, горная Такаяма, Фудзи над озером Кавагутико и ночной Токио.</p>
   </div>
-  <div class="scroll-hint"></div>
-</section>
-
-<!-- DEADLINE NOTICE -->
-<section class="deadline-section">
-  <div class="deadline-inner">
-    <div class="deadline-label">Важно</div>
-    <p class="deadline-title">Набор группы закрывается</p>
-    <span class="deadline-date">15 октября 2026</span>
-    <div class="deadline-rule"></div>
-    <p class="deadline-body">После этой даты бронируются все билеты и отели сразу на всю группу — синкансэн, Хогвартс, рёкан в Кавагутико. Места в ноябре разлетаются быстро, а часть позиций нужно покупать строго заранее.</p>
-  </div>
-</section>
-
-<!-- INTRO -->
-<section class="intro intro--single">
-  <div class="intro-text">
-    <div class="intro-label">О туре</div>
-    <h2 class="intro-headline">Это не экскурсия.<br>Это погружение.</h2>
-    <p class="intro-body">Ноябрь в Японии — особенное время. Клёны горят красным и оранжевым, воздух прохладный и прозрачный, и Фудзи видна почти каждый день. Мы проведём 13 дней так, как проводят их японцы: с онсэном под открытым небом, саке прямо у пивоварни, ранним рассветом у пагоды и ужином в японском ресторане.</p>
-</section>
-
-
-<!-- MOMENT 1: ФУДЗИ -->
-<div class="moment">
-  <div class="moment-bg"><img src="https://raw.githubusercontent.com/povmarkiz/japan/main/fuji.jpg" alt="Fuji Mountain">
-   loading="lazy" style="object-position: center 20%;"></div>
-  <div class="moment-overlay"></div>
-  <div class="moment-content">
-    <h2 class="moment-title">Фудзи на рассвете.<br>400 ступеней вверх.</h2>
-    <p class="moment-story">Будильник в 5:30. Темно, тихо, холодно. Ты поднимаешься по 400 ступеням к пагоде Чурэйто — и вдруг из-за горизонта выходит солнце, и вся долина у тебя под ногами. Фудзи в розовом свете, красные клёны, утренний туман над озером. Это один из тех кадров, ради которых едут в Японию. А потом — онсэн под открытым небом и завтрак-кайсэки прямо в рёкане.</p>
-  </div>
-</div>
-
-<!-- TWO-UP: ТОКИО ТАУЭР + СКАЙТРИ -->
-<div class="two-up">
-  <div class="mini-moment">
-    <div class="mini-moment-bg"><img src="https://raw.githubusercontent.com/povmarkiz/japan/refs/heads/main/Tokyo-Tower.jpg" alt="Tokyo Tower"> loading="lazy" style="object-position: center 50%;"></div>
-    <div class="mini-moment-overlay"></div>
-    <div class="mini-content">
-      <h3 class="mini-title">Tokyo Tower.<br>Весь в огнях.</h3>
-      <p class="mini-text">После заката башня загорается оранжевым. Вся 333-метровая конструкция светится над городом. Смотришь снизу из парка Сиба — и понимаешь, почему это один из главных символов Токио.</p>
-    </div>
-  </div>
-  <div class="mini-moment">
-    <div class="mini-moment-bg"><img src="https://raw.githubusercontent.com/povmarkiz/japan/refs/heads/main/skytower.jpg" alt="Tokyo Skytree" loading="lazy" style="object-position: center 30%;"></div>
-    <div class="mini-moment-overlay"></div>
-    <div class="mini-content">
-      <h3 class="mini-title">Tokyo Skytree.<br>Клёны у подножия.</h3>
-      <p class="mini-text">634 метра стали над парком Сумида — а вокруг горят осенние клёны. Момидзи у подножия самой высокой башни в мире. Такое сочетание бывает только в Японии.</p>
-    </div>
-  </div>
-</div>
-
-<!-- TWO-UP: ГИОН + GOLDEN GAI -->
-<div class="two-up">
-  <div class="mini-moment">
-    <div class="mini-moment-bg"><img src="https://raw.githubusercontent.com/povmarkiz/japan/refs/heads/main/gion.jpeg" alt="" loading="lazy" style="object-position: center 60%;"></div>
-    <div class="mini-moment-overlay"></div>
-    <div class="mini-content">
-      <h3 class="mini-title">Гион после заката.<br>Настоящий, живой.</h3>
-      <p class="mini-text">Весь день — современный мегаполис, метро, небоскрёбы. А потом — Гион после заката. Узкие переулки, деревянные фасады, свет сквозь бумажные окна. И силуэт майко в кимоно, торопящейся куда-то в темноту. Два разных мира в одном городе.</p>
-    </div>
-  </div>
-  <div class="mini-moment">
-    <div class="mini-moment-bg"><img src="https://raw.githubusercontent.com/povmarkiz/japan/refs/heads/main/golden-gai.webp" alt="" loading="lazy" style="object-position: center 50%;"></div>
-    <div class="mini-moment-overlay"></div>
-    <div class="mini-content">
-      <h3 class="mini-title">Golden Gai.<br>200 баров, 6 переулков.</h3>
-      <p class="mini-text">Каждый бар — на пять-восемь мест. За стойкой может сидеть тату-мастер, играющий блюз на акустике. Или бывший повар из Осаки, разливающий собственный умэсю. Просто заглядывай в двери.</p>
-    </div>
-  </div>
-</div>
-
-<!-- MOMENT 2: РЫБАЦКАЯ ДЕРЕВНЯ -->
-<div class="moment">
-  <div class="moment-bg"><img src="https://raw.githubusercontent.com/povmarkiz/japan/refs/heads/main/fishing.webp" alt="" loading="lazy" style="object-position: center 40%;"></div>
-  <div class="moment-overlay"></div>
-  <div class="moment-content">
-    <h2 class="moment-title">Деревня, которую<br>не показывают в рекламе.</h2>
-    <p class="moment-story">Три часа на север от Киото, на полуострове Тангo — 230 рыбацких домов, где первый этаж — гараж для лодок. Прямо над водой. Рыбаки живут здесь уже четыре столетия. Никаких автобусов с туристами, никакого Инстаграма у входа. Можно взять лодку и проплыть вдоль деревни с воды — и понять, что Япония умеет хранить тишину.</p>
-  </div>
-</div>
-
-<!-- STORY TEXT -->
-<div style="background: var(--black); padding: 0;">
-  <div class="story-text">
-    <div class="story-divider"></div>
-    <p class="s-quote">«Ноябрь — лучшее время для Японии. Не жарко, не дождливо. Клёны в огне. И Фудзи видна почти каждое утро.»</p>
-    <p class="s-body">Японцы называют это <em>момидзи</em> — сезон осенних клёнов. Он длится всего три недели. Мы попадаем в самый пик: Никко, Кавагутико, Нара, Арасияма — всё горит красным. Это одна из тех вещей, которые сложно объяснить до поездки, но невозможно забыть после.</p>
-  </div>
-</div>
-
-
-<!-- TWO-UP: СЭЙГАНТО + TENJUAN -->
-<div class="two-up">
-  <div class="mini-moment">
-    <div class="mini-moment-bg"><img src="https://raw.githubusercontent.com/povmarkiz/japan/refs/heads/main/Pagoda.jpg" alt="" loading="lazy" style="object-position: center 40%;"></div>
-    <div class="mini-moment-overlay"></div>
-    <div class="mini-content">
-      <h3 class="mini-title">Красная пагода<br>и белый водопад.</h3>
-      <p class="mini-text">Сэйганто-дзи стоит прямо перед водопадом Начи — самым высоким в Японии. Пагода красная, водопад белый, клёны вокруг оранжевые. Один из самых фотографируемых видов страны. И он такой же нереальный вживую.</p>
-    </div>
-  </div>
-  <div class="mini-moment">
-    <div class="mini-moment-bg"><img src="https://raw.githubusercontent.com/povmarkiz/japan/refs/heads/main/Tenjuan.webp" alt="" loading="lazy" style="object-position: center 50%;"></div>
-    <div class="mini-moment-overlay"></div>
-    <div class="mini-content">
-      <h3 class="mini-title">Сад Tenjuan.<br>Пруд, мхи, тишина.</h3>
-      <p class="mini-text">Субхрам Нандзэндзи, который большинство туристов проходит мимо. Пруд с карпами, мхи, отражение кленов в воде. В ноябре здесь буквально перехватывает дыхание.</p>
-    </div>
-  </div>
-</div>
-
-<!-- MOMENT 3: ХОГВАРТС -->
-<div class="moment">
-  <div class="moment-bg"><img src="https://raw.githubusercontent.com/povmarkiz/japan/refs/heads/main/Hogwarts.jpeg" alt="" loading="lazy" style="object-position: center 30%;"></div>
-  <div class="moment-overlay"></div>
-  <div class="moment-content">
-    <h2 class="moment-title">Хогвартс<br>в Токио.</h2>
-    <p class="moment-story">Warner Bros. Studio Tour Tokyo — крупнейший аттракцион Гарри Поттера в мире, первый в Азии. Настоящий Большой зал, костюмы героев фильма, Косой переулок, Запретный лес, Хогвартс-Экспресс с платформы 9¾. Дети или взрослые — без разницы: внутри все становятся студентами первого курса.</p>
-  </div>
-</div>
-
-<!-- TWO-UP: ДАЙКОКУ + ОЛЕНИ НАРЫ -->
-<div class="two-up">
-  <div class="mini-moment">
-    <div class="mini-moment-bg"><img src="https://raw.githubusercontent.com/povmarkiz/japan/refs/heads/main/Daikoku.jpg" alt="" loading="lazy" style="object-position: center 55%;"></div>
-    <div class="mini-moment-overlay"></div>
-    <div class="mini-content">
-      <h3 class="mini-title">Ночная парковка.<br>GT-R, Supra, NSX.</h3>
-      <p class="mini-text">Каждую среду после 20:00 на остров Дайкоку-Футо съезжается то, что японцы любят по-настоящему: Skyline R34, кастомные тачки, запах выхлопа и горячей резины. Ни один путеводитель этого не показывает.</p>
-    </div>
-  </div>
-  <div class="mini-moment">
-    <div class="mini-moment-bg"><img src="https://raw.githubusercontent.com/povmarkiz/japan/refs/heads/main/nara.webp" alt="Олени Нары" loading="lazy" style="object-position: center 50%;"></div>
-    <div class="mini-moment-overlay"></div>
-    <div class="mini-content">
-      <h3 class="mini-title">1200 оленей.<br>Просто ходят рядом.</h3>
-      <p class="mini-text">В Наре олени — священные животные, они гуляют прямо по улицам и паркам. Берёшь крекер в ларьке — и тебя окружает стадо. Никаких клеток, никаких смотрителей. Просто Япония.</p>
-    </div>
-  </div>
-</div>
-
-</div>
-
-<!-- TIMELINE -->
-<section class="timeline-section">
-  <div class="tl-header">
-    <div class="tl-label">Маршрут по дням</div>
-    <h2 class="tl-title">13 дней.<br>Каждый — другой.</h2>
-    <p style="font-size: 13px; color: #5a5248; line-height: 1.65; margin-top: 16px;">* Маршрут может меняться в зависимости от внешних условий.</p>
-  </div>
-  <div id="tlRows"></div>
-</section>
-
-<!-- PRACTICAL -->
-<div class="practical" id="practicalGrid"></div>
-
-<!-- PRICING SECTION -->
-<section style="background: #0a0908; padding: 80px 60px;">
-  <div style="max-width: 900px; margin: 0 auto;">
-    <div style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.25em; color: var(--gold); text-transform: uppercase; margin-bottom: 20px;">Стоимость</div>
-    <h2 style="font-family: var(--serif); font-size: clamp(28px, 4vw, 48px); font-weight: 400; color: var(--white); line-height: 1.15; letter-spacing: -0.01em; margin-bottom: 48px;">€2 150 с человека</h2>
-
-    <div class="pricing-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: rgba(250,247,242,0.06);">
-
-      <!-- Included -->
-      <div style="background: #0a0908; padding: 40px 36px;">
-        <div style="font-family: var(--mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 24px;">Включено в стоимость</div>
-        <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px;">
-          <li style="display: flex; gap: 12px; font-size: 14px; line-height: 1.6; color: rgba(250,247,242,0.7);"><span style="color: var(--gold); flex-shrink: 0;">—</span>Все отели и рёкан (12 ночей)</li>
-          <li style="display: flex; gap: 12px; font-size: 14px; line-height: 1.6; color: rgba(250,247,242,0.7);"><span style="color: var(--gold); flex-shrink: 0;">—</span>Завтраки в отелях</li>
-          <li style="display: flex; gap: 12px; font-size: 14px; line-height: 1.6; color: rgba(250,247,242,0.7);"><span style="color: var(--gold); flex-shrink: 0;">—</span>Весь транспорт по маршруту: синкансэн, автобусы, метро, такси</li>
-          <li style="display: flex; gap: 12px; font-size: 14px; line-height: 1.6; color: rgba(250,247,242,0.7);"><span style="color: var(--gold); flex-shrink: 0;">—</span>Все активности программы: входные билеты, Хогвартс, лодка в Инэ, Чурэйто, Арасияма</li>
-          <li style="display: flex; gap: 12px; font-size: 14px; line-height: 1.6; color: rgba(250,247,242,0.7);"><span style="color: var(--gold); flex-shrink: 0;">—</span>Фото на камеру и съемки с дрона</li>
-          <li style="display: flex; gap: 12px; font-size: 14px; line-height: 1.6; color: rgba(250,247,242,0.7);"><span style="color: var(--gold); flex-shrink: 0;">—</span>Организация и сопровождение</li>
-        </ul>
+  <div class="wrap" style="padding:0;max-width:calc(var(--wrap) + 44px)">
+    <div class="facts">
+      <div class="facts-grid">
+        <div class="fact"><b>3–12 апреля</b><span>2027 года</span></div>
+        <div class="fact"><b>10 дней</b><span>9 ночей</span></div>
+        <div class="fact"><b>Ведёт Марк</b><span>маленькая группа</span></div>
+        <div class="fact"><b class="soon">Анонс скоро</b><span>программа и цена</span></div>
+        <a class="btn" href="#book">В лист ожидания</a>
       </div>
-
-      <!-- Not included -->
-      <div style="background: #0a0908; padding: 40px 36px;">
-        <div style="font-family: var(--mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(250,247,242,0.3); margin-bottom: 24px;">Оплачивается отдельно</div>
-        <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px;">
-          <li style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px; line-height: 1.6; color: rgba(250,247,242,0.5);"><span>Авиабилеты</span><span style="font-family: var(--mono); font-size: 12px; color: rgba(250,247,242,0.3); white-space: nowrap;">~€800–900</span></li>
-          <li style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px; line-height: 1.6; color: rgba(250,247,242,0.5);"><span>Виза в Японию</span><span style="font-family: var(--mono); font-size: 12px; color: rgba(250,247,242,0.3); white-space: nowrap;">~€30</span></li>
-          <li style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px; line-height: 1.6; color: rgba(250,247,242,0.5);"><span>Страховка</span><span style="font-family: var(--mono); font-size: 12px; color: rgba(250,247,242,0.3); white-space: nowrap;">~€40–60</span></li>
-          <li style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px; line-height: 1.6; color: rgba(250,247,242,0.5);"><span>Обеды/ужины/перекусы и напитки</span><span style="font-family: var(--mono); font-size: 12px; color: rgba(250,247,242,0.3); white-space: nowrap;">~€600</span></li>
-          <li style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px; line-height: 1.6; color: rgba(250,247,242,0.5);"><span>Шопинг</span><span style="font-family: var(--mono); font-size: 12px; color: rgba(250,247,242,0.3); white-space: nowrap;">на сколько хватит места в чемодане</span></li>
-        </ul>
-      </div>
-
     </div>
+  </div>
+</section>
+<div class="band" role="presentation"></div>
 
-    <div style="margin-top: 2px; background: #0a0908; padding: 24px 36px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
-      <div style="font-size: 13px; color: rgba(250,247,242,0.35); line-height: 1.6; text-align: center; width: 100%;">Полностью вся поездка обойдётся <span style="color: rgba(250,247,242,0.6);">~€3 500</span></div>
+<section class="intro" id="about">
+  <div class="wrap intro-grid">
+    <h2>Четыре очень разные Японии</h2>
+    <div>
+      <p>Маршрут проходит через Киото с храмами и деревянными улочками, Такаяму в Японских Альпах, озеро Кавагутико у подножия Фудзи и Токио, который не спит.</p>
+      <p>Сейчас собираем программу и бронируем жильё. Маршрут по дням и цену опубликуем совсем скоро. Если хочешь поехать, напиши, и я добавлю тебя в лист ожидания.</p>
+      
     </div>
-
   </div>
 </section>
 
-<!-- CONTACT -->
-<div style="width: 120px; height: 1px; background: rgba(250,247,242,0.15); margin: 0 auto;"></div>
-<section style="background: var(--black); padding: 80px 60px; text-align: center;">
-  <div style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.25em; color: var(--gold); text-transform: uppercase; margin-bottom: 24px;">Связаться</div>
-  <h2 style="font-family: var(--serif); font-size: clamp(32px, 5vw, 56px); font-weight: 400; color: var(--white); line-height: 1.1; letter-spacing: -0.01em; margin-bottom: 20px;">Поедем<br><em style="color: rgba(250,247,242,0.45);">вместе?</em></h2>
-  <p style="font-size: 15px; font-weight: 300; color: rgba(250,247,242,0.6); max-width: 440px; margin: 0 auto 40px; line-height: 1.7;">Расскажи о себе и задай любые вопросы — отвечу в директе.</p>
-  <a href="https://ig.me/m/pov.markiz" target="_blank"
-     style="display: inline-flex; align-items: center; gap: 12px; background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045); color: #fff; text-decoration: none; padding: 16px 32px; border-radius: 100px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; transition: opacity .2s;"
-     onmouseover="this.style.opacity='.85'" onmouseout="this.style.opacity='1'">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="2" y="2" width="20" height="20" rx="5" stroke="white" stroke-width="1.5"/>
-      <circle cx="12" cy="12" r="4" stroke="white" stroke-width="1.5"/>
-      <circle cx="17.5" cy="6.5" r="1" fill="white"/>
-    </svg>
-    Написать в Instagram
-  </a>
-  <div style="font-family: var(--mono); font-size: 10px; letter-spacing: 0.15em; color: rgba(250,247,242,0.25); margin-top: 24px;">@pov.markiz · 16–28 ноября 2026</div>
+<section class="sec plan" id="plan">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Что увидим</h2>
+      <p>Киото, Такаяма, Кавагутико, Токио. Подробный план по дням появится вместе с ценой.</p>
+    </div>
+    <div class="why-grid" id="whyg">
+<article class="why-card">
+  <div class="why-ph"><img class="" src="assets/img/garden-s.webp" srcset="assets/img/garden-s.webp 800w, assets/img/garden.webp 1600w" sizes="(min-width: 900px) 25vw, 78vw" alt="Киото" loading="lazy" decoding="async"></div>
+  <h3>Киото</h3>
+  <p>Храмы, тихие сады с мхом и прудами и вечерние улочки Гиона.</p>
+</article>
+<article class="why-card">
+  <div class="why-ph"><img class="" src="assets/img/fuji-s.webp" srcset="assets/img/fuji-s.webp 800w, assets/img/fuji.webp 1600w" sizes="(min-width: 900px) 25vw, 78vw" alt="Фудзи" loading="lazy" decoding="async"></div>
+  <h3>Фудзи</h3>
+  <p>Озеро Кавагутико и вид на гору, ради которого едут в Японию.</p>
+</article>
+<article class="why-card">
+  <div class="why-ph"><img class="" src="assets/img/tokyo-s.webp" srcset="assets/img/tokyo-s.webp 800w, assets/img/tokyo.webp 1600w" sizes="(min-width: 900px) 25vw, 78vw" alt="Токио" loading="lazy" decoding="async"></div>
+  <h3>Токио</h3>
+  <p>Огни мегаполиса, небоскрёбы и еда, которую хочется пробовать всю ночь.</p>
+</article>
+<article class="why-card">
+  <div class="why-ph"><img class="" src="assets/img/bars-s.webp" srcset="assets/img/bars-s.webp 800w, assets/img/bars.webp 1600w" sizes="(min-width: 900px) 25vw, 78vw" alt="Бары на шесть мест" loading="lazy" decoding="async"></div>
+  <h3>Бары на шесть мест</h3>
+  <p>Голден-Гай: шесть переулков и две сотни крошечных баров, в каждый заходишь как в гости.</p>
+</article>
+    </div>
+    <div class="car-ctl car-mob">
+      <span class="count" id="whyg-count">1 / 4</span>
+      <div class="car-btns">
+        <button class="circ" data-scroll="whyg" data-dir="-1" aria-label="Предыдущая карточка"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="circ" data-scroll="whyg" data-dir="1" aria-label="Следующая карточка"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
 </section>
+<div class="band" role="presentation"></div>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Лист ожидания</h2>
+      <p>Программа и цена появятся скоро. Напиши мне в Telegram, и я добавлю тебя в лист ожидания.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Напиши мне в Telegram</h3><p>Расскажем, что уже известно, и ответим на первые вопросы.</p><a class="btn btn-light step-btn" href="https://t.me/xfufx" target="_blank" rel="noopener">Написать в Telegram</a></li>
+      <li><h3>Получи программу первым</h3><p>Пришлём маршрут по дням и цену, как только всё будет готово.</p></li>
+      <li><h3>Займи место</h3><p>Место можно забронировать до открытия записи для всех.</p></li>
+    </ol>
+  </div>
+  <div class="band" role="presentation"></div>
+</section>
+
+<section class="sec why-me" id="organizer">
+  <div class="wrap">
+    <div class="org">
+      <div class="org-ph"><img src="assets/img/mark.jpg" alt="Марк, организатор тура" loading="lazy"></div>
+      <div>
+        <h2>Марк</h2>
+        <p class="org-role">Организатор, автор блога <a href="https://instagram.com/pov.markiz" target="_blank" rel="noopener">@pov.markiz</a></p>
+        <p>Сертифицированный яхтенный капитан и путешественник. Уже несколько лет вожу небольшие группы в путешествия по Турции, Канарам, Мадейре, Японии, Африке и дальше.</p>
+        <p>По основной профессии я IT продакт-менеджер. Но однажды я заметил удивительную вещь: каким бы загруженным я ни был, путешествия всегда помогали выдохнуть и снова почувствовать вкус жизни. Так они и стали её неотъемлемой частью.</p>
+        <p class="co">Эту поездку ведём вдвоём с <a href="https://instagram.com/osssipskeka" target="_blank" rel="noopener">@osssipskeka</a>.</p>
+      </div>
+    </div>
+    <h3 class="wm-h">Зачем я это делаю</h3>
+    <div class="wm-grid">
+      <div class="wm-i"><h3>Каждая поездка как кино</h3><p>Я снимаю его на дрон, камеру и телефон. А сценарий складывается из мест, которые хочется показать: редких, настоящих, где бывали единицы.</p></div>
+      <div class="wm-i"><h3>Мы — команда</h3><p>Я за лёгкость, открытость и дружбу. После туров мы продолжаем общаться, видимся, снова едем куда-то вместе, помогаем друг другу, открываем новое и вдохновляем.</p></div>
+      <div class="wm-i"><h3>Здесь рады каждому</h3><p>Неважно, едете вы в такую поездку впервые или уже не в первый раз. Вы обязательно найдёте здесь себя.</p></div>
+    </div>
+    <p class="wm-final">Главное — добро, которое мы несём в мир.</p>
+  </div>
+</section>
+
+<section class="sec tours" id="tours">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Другие поездки</h2>
+      <p>Если даты или направление не подошли, вот куда мы едем дальше.</p>
+    </div>
+    <div class="tour-grid" id="toursg">
+<a class="card" href="https://thecrew-trips.github.io/cape-town/" style="--c:#E9B3A8">
+  <div class="c-ph"><img class="" src="assets/img/tour-capetown-s.webp" srcset="assets/img/tour-capetown-s.webp 800w, assets/img/tour-capetown.webp 1600w" sizes="(min-width: 900px) 25vw, 50vw" alt="Кейптаун" loading="lazy" decoding="async"></div>
+  <span class="c-date">5–12 февраля 2027</span><span class="c-price">2300 €</span>
+  <div class="c-body"><h3>Кейптаун</h3><p>Океан, горы, пингвины и сафари на краю Африки</p>
+    <div class="c-foot"><span class="c-btn">Подробнее</span></div></div>
+</a>
+<a class="card" href="https://thecrew-trips.github.io/turkey/" style="--c:#7FC8C2">
+  <div class="c-ph"><img class="" src="assets/img/tour-turkey-s.webp" srcset="assets/img/tour-turkey-s.webp 800w, assets/img/tour-turkey.webp 1600w" sizes="(min-width: 900px) 25vw, 50vw" alt="Яхтинг в Турции" loading="lazy" decoding="async"></div>
+  <span class="c-date">22–29 мая 2027</span><span class="c-price">1390 €</span>
+  <div class="c-body"><h3>Яхтинг в Турции</h3><p>Неделя на яхте вдоль бирюзовых бухт</p>
+    <div class="c-foot"><span class="c-btn">Подробнее</span></div></div>
+</a>
+<a class="card" href="https://thecrew-trips.github.io/namibia/" style="--c:#D9865E">
+  <div class="c-ph"><img class="" src="assets/img/tour-namibia-s.webp" srcset="assets/img/tour-namibia-s.webp 800w, assets/img/tour-namibia.webp 1600w" sizes="(min-width: 900px) 25vw, 50vw" alt="Намибия" loading="lazy" decoding="async"></div>
+  <span class="c-date">12–21 июня 2027</span><span class="c-price">по себестоимости</span>
+  <div class="c-body"><h3>Намибия</h3><p>Красные дюны, океан и сафари в Этоше</p>
+    <div class="c-foot"><span class="c-soon">Анонс скоро</span></div></div>
+</a>
+<a class="card" href="https://thecrew-trips.github.io/italy/" style="--c:#B59BD0">
+  <div class="c-ph"><img class="" src="assets/img/tour-italy-s.webp" srcset="assets/img/tour-italy-s.webp 800w, assets/img/tour-italy.webp 1600w" sizes="(min-width: 900px) 25vw, 50vw" alt="Яхтинг в Италии" loading="lazy" decoding="async"></div>
+  <span class="c-date">21–28 августа 2027</span><span class="c-price">по себестоимости</span>
+  <div class="c-body"><h3>Яхтинг в Италии</h3><p>Эолийские острова и вулкан Стромболи</p>
+    <div class="c-foot"><span class="c-soon">Анонс скоро</span></div></div>
+</a>
+<a class="card" href="https://thecrew-trips.github.io/mauritius/" style="--c:#7DA7D9">
+  <div class="c-ph"><img class="" src="assets/img/tour-mauritius-s.webp" srcset="assets/img/tour-mauritius-s.webp 800w, assets/img/tour-mauritius.webp 1600w" sizes="(min-width: 900px) 25vw, 50vw" alt="Маврикий" loading="lazy" decoding="async"></div>
+  <span class="c-date">4–13 сентября 2027</span><span class="c-price">2600 €</span>
+  <div class="c-body"><h3>Маврикий</h3><p>Вилла у океана, киты и гидросамолёт</p>
+    <div class="c-foot"><span class="c-btn">Подробнее</span></div></div>
+</a>
+<a class="card" href="https://thecrew-trips.github.io/turkey/september/" style="--c:#5FB3AC">
+  <div class="c-ph"><img class="" src="assets/img/tour-turkey-sep-s.webp" srcset="assets/img/tour-turkey-sep-s.webp 800w, assets/img/tour-turkey-sep.webp 1600w" sizes="(min-width: 900px) 25vw, 50vw" alt="Яхтинг в Турции" loading="lazy" decoding="async"></div>
+  <span class="c-date">25 сен – 2 окт 2027</span><span class="c-price">1390 €</span>
+  <div class="c-body"><h3>Яхтинг в Турции</h3><p>Бархатный сезон под парусом</p>
+    <div class="c-foot"><span class="c-btn">Подробнее</span></div></div>
+</a>
+<a class="card" href="https://thecrew-trips.github.io/turkey/october/" style="--c:#4E9C96">
+  <div class="c-ph"><img class="" src="assets/img/tour-turkey-oct-s.webp" srcset="assets/img/tour-turkey-oct-s.webp 800w, assets/img/tour-turkey-oct.webp 1600w" sizes="(min-width: 900px) 25vw, 50vw" alt="Яхтинг в Турции" loading="lazy" decoding="async"></div>
+  <span class="c-date">2–9 октября 2027</span><span class="c-price">1390 €</span>
+  <div class="c-body"><h3>Яхтинг в Турции</h3><p>Тёплое море и пустые бухты в октябре</p>
+    <div class="c-foot"><span class="c-btn">Подробнее</span></div></div>
+</a>
+<a class="card" href="https://thecrew-trips.github.io/japan/autumn/" style="--c:#E58F7A">
+  <div class="c-ph"><img class="" src="assets/img/tour-japan-autumn-s.webp" srcset="assets/img/tour-japan-autumn-s.webp 800w, assets/img/tour-japan-autumn.webp 1600w" sizes="(min-width: 900px) 25vw, 50vw" alt="Япония осенью" loading="lazy" decoding="async"></div>
+  <span class="c-date">27 ноя – 6 дек 2027</span>
+  <div class="c-body"><h3>Япония осенью</h3><p>Киото, Такаяма, Фудзи и Токио</p>
+    <div class="c-foot"><span class="c-soon">Анонс скоро</span></div></div>
+</a>
+<a class="card" href="https://thecrew-trips.github.io/" style="--c:#E9C46A">
+  <div class="c-ph"><img class="" src="assets/img/tour-newyear-s.webp" srcset="assets/img/tour-newyear-s.webp 800w, assets/img/tour-newyear.webp 1600w" sizes="(min-width: 900px) 25vw, 50vw" alt="Новогодний тур" loading="lazy" decoding="async"></div>
+  <span class="c-date">30 дек – 8 янв</span>
+  <div class="c-body"><h3>Новогодний тур</h3><p>Куда едем, пока секрет</p>
+    <div class="c-foot"><span class="c-soon">Анонс скоро</span></div></div>
+</a>
+    </div>
+    <div class="car-ctl tours-ctl">
+      <span class="count" id="toursg-count">1 / 9</span>
+      <div class="car-btns">
+        <button class="circ" data-scroll="toursg" data-dir="-1" aria-label="Предыдущая поездка"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="circ" data-scroll="toursg" data-dir="1" aria-label="Следующая поездка"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
 
 <footer>
-  <div class="footer-jp">日本の旅</div>
-  <div class="footer-copy">Авторский тур · Ноябрь 2026</div>
+  <div class="wrap">
+    <span>The Crew. Япония, апрель 2027</span>
+    <a href="https://instagram.com/pov.markiz" target="_blank" rel="noopener">@pov.markiz</a>
+  </div>
 </footer>
 
+<div class="mcta" id="mcta"><a class="btn" href="#book">В лист ожидания</a></div>
+
 <script>
-const tlData = [
-  { day:"16", city:"Токио", event:"Прилёт. Синдзюку, Кабукитё.", desc:"Первый вечер в городе, который никогда не спит.", badge:null },
-  { day:"17", city:"Токио", event:"Асакуса · Tokyo Skytree · Warner Bros. Studio Tour", desc:"Клёны у подножия самой высокой башни в мире — и Хогвартс вечером.", badge:{type:"hp",text:"Хогвартс"} },
-  { day:"18", city:"Токио", event:"Мэйдзи · Сибуя · Tokyo Tower · Golden Gai", desc:"Оранжевые огни башни после заката — и 200 крошечных баров ночью.", badge:{type:"special",text:"Golden Gai"} },
-  { day:"19", city:"Йокогама", event:"Chinatown · Daikoku Futo", desc:"Ночная парковка с GT-R и Supra — культура, которой нет ни в одном путеводителе.", badge:{type:"special",text:"Car culture"} },
-  { day:"20", city:"Кавагутико", event:"Переезд к Фудзи. Рёкан, онсэн.", desc:"Первый вид на Фудзи. Хото-набэ. Горячие источники под открытым небом.", badge:{type:"nature",text:"Онсэн"} },
-  { day:"21", city:"Кавагутико", event:"Lawson на рассвете · Чурэйто · Озеро Мотосу", desc:"Самый узнаваемый вид Японии — пагода и Фудзи. И тот самый конбини из инстаграма.", badge:{type:"special",text:"Рассвет"} },
-  { day:"22", city:"Киото", event:"Переезд синкансэном · Гион", desc:"Поезд 300 км/ч — и вечером уже переулки квартала гейш.", badge:{type:"culture",text:"Синкансэн"} },
-  { day:"23", city:"Киото", event:"Tenjuan · Нандзэндзи · Фусими Инари", desc:"Самый красивый сад ноябрьского Киото. 10 000 ворот на горе.", badge:{type:"special",text:"Tenjuan"} },
-  { day:"24", city:"Инэ", event:"Рыбацкая деревня на воде", desc:"Три часа от Киото — и другая Япония. Лодки, рыбаки, тишина.", badge:{type:"nature",text:"Аутентика"} },
-  { day:"25", city:"Киото", event:"Арасияма · Нисики · Вечерний Гион", desc:"Бамбуковая роща, 120 лавок рынка, виски-бар ночью.", badge:null },
-  { day:"26", city:"Начи", event:"Водопад Начи 133м · Сэйганто-дзи", desc:"Самый высокий водопад Японии и красная пагода перед ним. UNESCO.", badge:{type:"special",text:"UNESCO"} },
-  { day:"27", city:"Осака", event:"Синсайбаши · Нара · 1200 оленей · Дотонбори", desc:"Шопинг утром, олени днём, неоновое сердце Осаки вечером.", badge:{type:"nature",text:"Олени Нары"} },
-  { day:"28", city:"Вылет", event:"Кансай → домой", desc:"Последний день. Багаж воспоминаний — не ограничен.", badge:null },
-];
-
-const container = document.getElementById('tlRows');
-tlData.forEach((d, i) => {
-  const row = document.createElement('div');
-  row.className = 'tl-row';
-  const badgeHTML = d.badge ? `<span class="tl-badge ${d.badge.type}">${d.badge.text}</span>` : '';
-  row.innerHTML = `
-    <div class="tl-date-col"><div class="tl-day">${d.day}</div><div class="tl-mon">ноя</div></div>
-    <div class="tl-line-col"><div class="tl-dot"></div><div class="tl-vline"></div></div>
-    <div class="tl-body">
-      <div class="tl-city">${d.city}</div>
-      <div class="tl-event">${d.event}</div>
-      <div class="tl-desc">${d.desc}</div>
-      ${badgeHTML}
-    </div>
-  `;
-  row.style.transitionDelay = `${i * 0.04}s`;
-  container.appendChild(row);
-});
-
-const practicalData = [
-  { icon:"🚄", title:"Транспорт", body:"Между городами летим на <strong>синкансэне</strong> — японском скоростном поезде. По 300 км/ч, плавно, вовремя. Внутри городов — метро и автобусы по единой карте. Всё включено, ничего не надо покупать самостоятельно." },
-  { icon:"🏨", title:"Ночлег", body:"<strong>Токио</strong> — отель Синдзюку. <strong>Кавагутико</strong> — рёкан с онсэном. <strong>Киото</strong> — отель у Гиона. <strong>Осака</strong> — отель в районе Намба." },
-  { icon:"🍁", title:"Ноябрь — koyo", body:"Пик осенней листвы. Клёны горят <strong>красным и оранжевым</strong>. Температура +10–16°C, сухо, ясно. Лучшее время для Японии." },
-  { icon:"🎟", title:"Хогвартс", body:"<strong>Warner Bros. Studio Tour Tokyo</strong> — крупнейший аттракцион Гарри Поттера в мире, первый в Азии. Большой зал, Косой переулок, Хогвартс-Экспресс." },
-  { icon:"💴", title:"Деньги", body:"Япония — страна наличных. Обмен в аэропорту или снятие в <strong>7-Eleven ATM</strong>. Бюджет на еду: ¥3–8 тысяч в день." },
-  { icon:"👥", title:"Группа", body:"Авторский тур с небольшой группой — попадаем в <strong>маленькие рестораны</strong>, не стоим в очередях, ездим вместе." },
-];
-
-const pg = document.getElementById('practicalGrid');
-practicalData.forEach(p => {
-  const cell = document.createElement('div');
-  cell.className = 'prac-cell';
-  cell.innerHTML = `<div class="prac-icon">${p.icon}</div><div class="prac-title">${p.title}</div><div class="prac-body">${p.body}</div>`;
-  pg.appendChild(cell);
-});
-
-// Observer
-const obs = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); obs.unobserve(e.target); } });
-}, { threshold: 0.1 });
-document.querySelectorAll('.tl-row').forEach(r => obs.observe(r));
+(function(){
+  var nav = document.getElementById('nav'), mcta = document.getElementById('mcta'), book = document.getElementById('book');
+  function onScroll(){
+    var y = window.scrollY, h = window.innerHeight;
+    nav.classList.toggle('solid', y > h * 0.7);
+    if (mcta && book) { var bookTop = book.getBoundingClientRect().top; mcta.classList.toggle('on', y > h * 0.9 && bookTop > h); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  function step(el){ var c = el.firstElementChild; if(!c) return el.clientWidth; var gap = parseFloat(getComputedStyle(el).columnGap || getComputedStyle(el).gap) || 0; return c.getBoundingClientRect().width + gap; }
+  document.querySelectorAll('[data-scroll]').forEach(function(b){
+    b.addEventListener('click', function(){ var el = document.getElementById(b.dataset.scroll); el.scrollBy({left: step(el) * +b.dataset.dir, behavior:'smooth'}); });
+  });
+  function idx(el){ return Math.round(el.scrollLeft / step(el)); }
+  ['gal','whyg','yg','toursg'].forEach(function(id){ var el = document.getElementById(id), c = document.getElementById(id + '-count'); if (!el || !c) return;
+    el.addEventListener('scroll', function(){ var k = idx(el); if (el.scrollLeft + el.clientWidth >= el.scrollWidth - 4) k = el.children.length - 1; c.textContent = Math.min(k + 1, el.children.length) + ' / ' + el.children.length; }, {passive:true}); });
+})();
 </script>
 </body>
 </html>
